@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.zip
+*.bak
+*.dbf
+*.csv
+!sample_jobs.csv
+demo_output/
+demo_schedule/
+demo_input/
+demo_restored/
